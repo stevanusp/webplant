@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Python 3 with pip and venv installed
+- Python 3.10 or newer with pip and venv installed
 
 ## Installation
 
